@@ -3,7 +3,7 @@
   "version": "0.2.2",
   "description": "Library for handling console logs in tests in a flexible way",
   "keywords": [],
-  "author": "Trey Cucco <trey.cucco@close.com>",
+  "author": "Close Team <engineering@close.com>",
   "license": "MIT",
   "engines": {
     "node": ">=14",
